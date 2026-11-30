@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidShield AdGuard</string>
+    <string name="accessibility_desc">ดูเฉพาะชื่อแอปที่เปิดหน้าต่างขึ้นมา เพื่อหาแอปที่เด้งโฆษณาเอง ไม่อ่านเนื้อหาบนหน้าจอและไม่ส่งข้อมูลออกนอกเครื่อง</string>
+</resources>
